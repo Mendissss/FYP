@@ -1,0 +1,10 @@
+Week 05 Progress
+
+- Created texture analysis module
+- Loaded cover image successfully
+- Converted image to grayscale
+- Calculated local texture complexity using local standard deviation
+- Generated texture map: img1_texture_map.png
+- Calculated texture statistics
+- Saved texture statistics to texture_analysis.txt
+- Week 05 completed successfully

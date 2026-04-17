@@ -1,0 +1,6 @@
+Saliency Analysis Results
+=========================
+Mean saliency: 6.088205
+Max saliency: 252.000000
+Min saliency: 0.000000
+Saliency standard deviation: 19.957205

@@ -1,0 +1,113 @@
+Technical Documentation Pack
+============================
+
+1. Project Title
+----------------
+Adaptive Region-Aware Steganography (Content-Aware AI)
+
+2. Project Objective
+--------------------
+The objective of the project is to develop an image steganography system that uses image-content analysis to guide adaptive data embedding. Instead of embedding secret data uniformly across the entire image, the proposed system identifies more suitable regions using edge, texture, and saliency cues, and then applies adaptive LSB embedding based on region suitability.
+
+3. Implemented Modules
+----------------------
+a) Baseline LSB Module
+   - Embeds a secret message using standard 1-bit LSB substitution.
+   - Extracts the hidden message from the stego image.
+
+b) Baseline Evaluation Module
+   - Calculates PSNR, SSIM, and payload information for the baseline method.
+
+c) Edge Analysis Module
+   - Uses Canny edge detection to identify strong boundary regions in the image.
+
+d) Texture Analysis Module
+   - Uses local standard deviation to measure image texture complexity.
+
+e) Saliency Analysis Module
+   - Uses spectral residual saliency to estimate visually important regions.
+
+f) Region Suitability Module
+   - Combines edge, texture, and saliency into a single suitability score map.
+   - Classifies image regions/pixels into high, medium, and low suitability.
+
+g) Adaptive Embedding Module
+   - Uses the suitability map to control embedding strength.
+   - High suitability regions use stronger embedding, medium regions use lighter embedding, and low suitability regions are skipped.
+   - Uses a 32-bit payload-length header for reliable extraction.
+
+h) Adaptive Extraction Module
+   - Reconstructs the suitability map from the original cover image.
+   - Extracts the exact payload length using the 32-bit header.
+   - Recovers the hidden message correctly.
+
+i) Comparison and Multi-Image Testing Module
+   - Compares baseline and adaptive methods using PSNR and SSIM.
+   - Performs testing across multiple cover images.
+
+4. Full System Workflow
+-----------------------
+1. Load cover image.
+2. Read secret message.
+3. For adaptive mode, generate edge, texture, and saliency maps.
+4. Combine the maps into a region suitability map.
+5. Embed the secret message into the image.
+   - Baseline method uses simple LSB.
+   - Adaptive method uses suitability-guided embedding.
+6. Save the stego image.
+7. Extract the message from the stego image.
+8. Evaluate image quality and extraction success.
+9. Compare baseline and adaptive performance.
+
+5. Current Experimental Status
+------------------------------
+The current prototype includes a fully working baseline system and a fully working adaptive system. Both embedding and extraction have been successfully tested. The system has also been evaluated using PSNR and SSIM, compared against a baseline LSB method, and tested across multiple cover images.
+
+6. Key Experimental Findings
+----------------------------
+- The baseline method generally produced slightly higher PSNR values.
+- The adaptive method successfully embedded and extracted the secret message.
+- The adaptive method introduced region-aware and content-aware behavior based on image analysis.
+- Multi-image tests confirmed successful adaptive extraction across tested images.
+
+7. Strengths of the Current Prototype
+-------------------------------------
+- Working end-to-end prototype.
+- Clear baseline and proposed method comparison.
+- Uses multiple image-content cues.
+- Includes exact payload-length header for reliable adaptive extraction.
+- Produces both numerical and visual result evidence.
+
+8. Current Limitations
+----------------------
+- Current testing uses a small number of images.
+- Evaluation currently focuses mostly on PSNR, SSIM, and extraction success.
+- The suitability logic is pixel-based rather than block-based.
+- The weighting values for edge, texture, and saliency are manually chosen and not yet optimized.
+
+9. Possible Next Improvements
+-----------------------------
+- Increase the number of test images.
+- Test different message sizes and payload levels.
+- Explore block-based region suitability classification.
+- Add more evaluation metrics or simple detectability tests.
+- Refine weighting parameters for the suitability map.
+
+10. Supporting Files Produced
+-----------------------------
+results\metrics\baseline_evaluation.txt
+results\metrics\adaptive_embedding.txt
+results\metrics\baseline_vs_adaptive_comparison.txt
+results\metrics\multi_image_test_results.txt
+results\metrics\week12_result_summary.txt
+results\metrics\final_experimental_result_pack.txt
+results\plots\baseline_vs_adaptive_psnr.png
+results\plots\adaptive_extraction_success.png
+results\screenshots\img1_edge_map.png
+results\screenshots\img1_texture_map.png
+results\screenshots\img1_saliency_map.png
+results\screenshots\img1_suitability_map.png
+
+11. Conclusion
+--------------
+The project currently has a strong technical foundation. The prototype demonstrates that adaptive, region-aware, and content-aware embedding is feasible within a practical undergraduate implementation. The current work is suitable for refinement, expansion, and integration into formal project documentation.

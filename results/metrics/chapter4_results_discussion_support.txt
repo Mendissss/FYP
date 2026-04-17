@@ -1,0 +1,82 @@
+Chapter 4 Results and Discussion Support Pack
+=============================================
+
+1. Overview of Experimental Evaluation
+--------------------------------------
+The prototype was evaluated using both a baseline LSB method and a proposed adaptive region-aware method. The evaluation focused on payload capacity, PSNR, SSIM, and message extraction success. Testing was conducted first on a single image and later extended to multiple images.
+
+2. Payload Used in the Experiments
+----------------------------------
+Payload characters: 55
+Payload bits: 440
+
+3. Single-Image Result Summary
+------------------------------
+Baseline LSB method:
+  PSNR: 85.5362 dB
+  SSIM: 1.000000
+
+Adaptive region-aware method:
+  PSNR: 82.9540 dB
+  SSIM: 1.000000
+
+Interpretation:
+The baseline method achieved slightly higher PSNR in the single-image test. This is expected because baseline LSB applies lighter and simpler embedding. However, the adaptive method still maintained very high structural similarity while introducing content-aware embedding behavior.
+
+4. Multi-Image Testing Summary
+------------------------------
+img1.png:
+  Baseline PSNR: 85.5362 dB
+  Adaptive PSNR: 82.9540 dB
+  Adaptive extraction success: True
+
+img2.png:
+  Baseline PSNR: 84.3795 dB
+  Adaptive PSNR: 80.5461 dB
+  Adaptive extraction success: True
+
+img3.png:
+  Baseline PSNR: 92.0039 dB
+  Adaptive PSNR: 90.1143 dB
+  Adaptive extraction success: True
+
+img4.png:
+  Baseline PSNR: 91.9428 dB
+  Adaptive PSNR: 87.8388 dB
+  Adaptive extraction success: True
+
+5. Average Multi-Image Results
+------------------------------
+Average baseline PSNR: 88.4656 dB
+Average adaptive PSNR: 85.3633 dB
+Average PSNR difference (baseline - adaptive): 3.1023 dB
+Adaptive extraction success count: 4/4
+
+6. Discussion of Findings
+-------------------------
+The experimental results show that the baseline method generally achieved slightly higher PSNR values than the adaptive method. This result is reasonable because the baseline uses a simpler embedding strategy and modifies image data more conservatively. By contrast, the proposed adaptive method intentionally varies embedding behavior according to region suitability, which can introduce slightly greater local modification in highly suitable regions.
+
+Even so, the adaptive method successfully recovered the hidden message in the conducted tests and maintained high image quality overall. This is significant because the main contribution of the proposed method is not only image quality, but also intelligent region-aware embedding guided by edge, texture, and saliency information.
+
+The results therefore suggest that the adaptive method offers a stronger research contribution than plain LSB, even in cases where the baseline method produces slightly better PSNR values. The adaptive method is more aligned with the project objective because it introduces content-aware decision-making into the embedding process.
+
+7. Strength of the Current Results
+---------------------------------
+The results provide evidence that:
+- The baseline method works correctly.
+- The adaptive method works correctly.
+- The adaptive method can recover the secret message successfully.
+- The system operates across multiple cover images.
+- The proposed method is experimentally defendable as a region-aware prototype.
+
+8. Limitations of the Current Results
+------------------------------------
+The current results are still limited by the following factors:
+- Only a small number of test images were used.
+- Evaluation focused mainly on PSNR, SSIM, and extraction success.
+- The suitability weights were manually chosen.
+- The current adaptive logic is pixel-based rather than block-based.
+
+9. Discussion-Oriented Conclusion
+---------------------------------
+Overall, the experimental findings support the feasibility of the proposed adaptive region-aware steganography system. Although the baseline method produced slightly higher PSNR values in current tests, the adaptive method demonstrated successful embedding, successful extraction, and meaningful content-aware behavior. These findings provide a solid basis for Chapter 4 discussion and later refinement of the system.

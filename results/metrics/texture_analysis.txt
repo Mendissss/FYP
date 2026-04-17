@@ -1,0 +1,6 @@
+Texture Analysis Results
+========================
+Mean texture: 3.191946
+Max texture: 110.311005
+Min texture: 0.000000
+Texture standard deviation: 12.796639

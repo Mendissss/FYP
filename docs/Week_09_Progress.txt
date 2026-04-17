@@ -1,0 +1,8 @@
+Week 09 Progress
+
+- Improved adaptive embedding and extraction using a 32-bit payload-length header
+- Replaced marker-only stopping with exact payload-length extraction
+- Rebuilt suitability map from the original cover image during extraction
+- Successfully extracted the hidden message from the adaptive stego image
+- Verified that the extracted adaptive message matches the original message
+- Week 09 completed successfully

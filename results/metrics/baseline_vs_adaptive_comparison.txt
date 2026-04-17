@@ -1,0 +1,19 @@
+Baseline vs Adaptive Comparison Results
+======================================
+Payload (characters): 65
+Payload (bits): 520
+
+Baseline LSB Results
+--------------------
+PSNR: 85.0183 dB
+SSIM: 1.000000
+
+Adaptive Method Results
+-----------------------
+PSNR: 81.8510 dB
+SSIM: 1.000000
+
+Simple Interpretation
+---------------------
+Baseline has higher PSNR than adaptive method.
+Adaptive method has higher SSIM than baseline.

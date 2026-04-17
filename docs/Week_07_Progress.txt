@@ -1,0 +1,11 @@
+Week 07 Progress
+
+- Created region suitability analysis module
+- Loaded cover image successfully
+- Generated edge, texture, and saliency maps
+- Normalized all three maps
+- Combined the maps into a region suitability score map
+- Classified suitability into high, medium, and low
+- Saved suitability map: img1_suitability_map.png
+- Saved suitability statistics to region_suitability.txt
+- Week 07 completed successfully

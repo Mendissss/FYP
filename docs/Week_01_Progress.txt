@@ -1,0 +1,14 @@
+Week 01 Progress
+
+- Installed Python 3.13
+- Installed Visual Studio Code
+- Installed Python extension in VS Code
+- Created FYP project folder structure
+- Created Python virtual environment
+- Installed required libraries: opencv-python, numpy, matplotlib, scikit-image, pillow
+- Added sample cover images
+- Added sample secret message file
+- Created and tested Python image loading script
+- Successfully loaded an image using OpenCV
+- Successfully saved an output test image
+- Week 01 completed successfully

@@ -1,0 +1,9 @@
+Week 12 Progress
+
+- Created result summary module
+- Calculated summary statistics from multi-image test results
+- Verified input list lengths
+- Saved summary report to week12_result_summary.txt
+- Generated PSNR comparison graph
+- Generated adaptive extraction success graph
+- Week 12 completed successfully

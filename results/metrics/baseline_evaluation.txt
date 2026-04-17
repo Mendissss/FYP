@@ -1,0 +1,6 @@
+Baseline LSB Evaluation Results
+===============================
+PSNR: 85.0183 dB
+SSIM: 1.000000
+Payload (characters): 65
+Payload (bits): 520

@@ -1,0 +1,59 @@
+Supervisor Development Summary
+==============================
+
+1. Project Title
+----------------
+Adaptive Region-Aware Steganography (Content-Aware AI)
+
+2. Current Development Status
+-----------------------------
+The project currently has a working prototype consisting of both a baseline LSB steganography system and a proposed adaptive region-aware steganography system. The adaptive method is supported by image-content analysis using edge, texture, and saliency information.
+
+3. Work Completed So Far
+------------------------
+- Environment setup and project structure completed.
+- Baseline LSB embedding and extraction implemented.
+- Baseline evaluation completed using PSNR, SSIM, and payload.
+- Edge analysis module implemented.
+- Texture analysis module implemented.
+- Saliency analysis module implemented.
+- Region suitability mapping implemented.
+- Adaptive embedding implemented.
+- Adaptive extraction implemented.
+- Baseline vs adaptive comparison completed.
+- Multi-image testing completed.
+- Result summary, graphs, and documentation packs completed.
+
+4. Current Technical Capability of the Prototype
+-----------------------------------------------
+The prototype is currently capable of:
+- Hiding a secret message using standard LSB embedding.
+- Recovering the hidden message from the baseline stego image.
+- Analyzing the cover image using edge, texture, and saliency cues.
+- Combining these cues into a region suitability map.
+- Embedding the secret message adaptively according to region suitability.
+- Recovering the hidden message from the adaptive stego image using a payload-length header.
+- Comparing baseline and adaptive performance using image-quality metrics.
+
+5. Current Experimental Findings
+-------------------------------
+Initial results show that the baseline method generally produces slightly higher PSNR values, which is expected because it uses simpler and lighter embedding. However, the adaptive method has successfully demonstrated region-aware and content-aware embedding behavior, while also recovering the hidden message correctly. Multi-image testing has shown that adaptive extraction succeeded across the tested images.
+
+6. Current Value of the Proposed Method
+--------------------------------------
+Although the baseline method may produce slightly better quality metrics in some test cases, the proposed method offers a stronger research contribution because it introduces intelligent region selection based on image content. This makes the system more closely aligned to the project objective of adaptive region-aware steganography.
+
+7. Current Limitations
+----------------------
+- Testing has been conducted on a relatively small number of images.
+- Weighting values for the suitability map are manually selected.
+- The current approach is pixel-based rather than block-based.
+- Evaluation is currently limited mainly to PSNR, SSIM, payload, and extraction success.
+
+8. Next Development Direction
+-----------------------------
+The next logical development direction is to strengthen the experimental depth and final academic presentation of the system. This may include broader testing, refinement of suitability weighting, block-based region design, and improved documentation for final submission and viva preparation.
+
+9. Overall Summary
+------------------
+At the current stage, the project has moved beyond concept and documentation into a functioning prototype. The core adaptive mechanism has been implemented successfully, and the project now has a solid technical and experimental base for further refinement and formal final-year project reporting.

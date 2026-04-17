@@ -1,0 +1,8 @@
+Week 11 Progress
+
+- Created multi-image testing module
+- Processed multiple cover images automatically
+- Calculated baseline PSNR and adaptive PSNR for each image
+- Verified adaptive extraction success for each image
+- Saved all test results to multi_image_test_results.txt
+- Week 11 completed successfully

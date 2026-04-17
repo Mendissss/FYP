@@ -1,0 +1,5 @@
+Edge Analysis Results
+=====================
+Total pixels: 420000
+Edge pixels: 4983
+Edge ratio: 0.011864

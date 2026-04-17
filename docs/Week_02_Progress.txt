@@ -1,0 +1,11 @@
+Week 02 Progress
+
+- Created baseline LSB steganography system
+- Read secret message from secret1.txt
+- Converted secret message into binary
+- Embedded secret message into img1.png using LSB
+- Generated stego image: stego_img1.png
+- Extracted hidden message from stego image
+- Saved extracted message to extracted_secret1.txt
+- Verified that extracted message matches original
+- Week 02 completed successfully 

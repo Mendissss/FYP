@@ -1,0 +1,72 @@
+Final Experimental Result Pack
+==============================
+
+1. Project Result Overview
+--------------------------
+This result pack summarizes the development and testing outcomes of the project 'Adaptive Region-Aware Steganography (Content-Aware AI)'. The system includes both a baseline LSB method and a proposed adaptive region-aware method.
+
+2. Payload Information
+----------------------
+Payload (characters): 55
+Payload (bits): 440
+
+3. Single-Image Comparison Summary
+----------------------------------
+Baseline LSB:
+  PSNR: 85.5362 dB
+  SSIM: 1.000000
+
+Adaptive Method:
+  PSNR: 82.9540 dB
+  SSIM: 1.000000
+
+4. Multi-Image Testing Summary
+------------------------------
+img1.png:
+  Baseline PSNR: 85.5362 dB
+  Adaptive PSNR: 82.9540 dB
+  Adaptive extraction success: True
+
+img2.png:
+  Baseline PSNR: 84.3795 dB
+  Adaptive PSNR: 80.5461 dB
+  Adaptive extraction success: True
+
+img3.png:
+  Baseline PSNR: 92.0039 dB
+  Adaptive PSNR: 90.1143 dB
+  Adaptive extraction success: True
+
+img4.png:
+  Baseline PSNR: 91.9428 dB
+  Adaptive PSNR: 87.8388 dB
+  Adaptive extraction success: True
+
+5. Average Results
+------------------
+Average baseline PSNR: 88.4656 dB
+Average adaptive PSNR: 85.3633 dB
+Average PSNR difference (baseline - adaptive): 3.1023 dB
+Adaptive extraction success count: 4/4
+
+6. Interpretation of Results
+----------------------------
+The baseline method achieved slightly higher PSNR values in the current tests, which is expected because it uses simpler and lighter embedding. However, the proposed adaptive method successfully embedded and extracted the hidden message while introducing content-aware and region-aware behavior through edge, texture, and saliency analysis. This makes the adaptive method more aligned with the research objective even when the baseline method shows slightly higher image-quality values in some cases.
+
+7. Key Supporting Result Files
+------------------------------
+results\metrics\baseline_evaluation.txt
+results\metrics\adaptive_embedding.txt
+results\metrics\baseline_vs_adaptive_comparison.txt
+results\metrics\multi_image_test_results.txt
+results\metrics\week12_result_summary.txt
+results\plots\baseline_vs_adaptive_psnr.png
+results\plots\adaptive_extraction_success.png
+results\screenshots\img1_edge_map.png
+results\screenshots\img1_texture_map.png
+results\screenshots\img1_saliency_map.png
+results\screenshots\img1_suitability_map.png
+
+8. Conclusion
+-------------
+The experimental results confirm that the proposed adaptive region-aware steganography system is operational, able to recover the hidden message correctly, and capable of using content-based region selection for embedding. This provides a strong prototype foundation for further refinement, broader testing, and final report discussion.

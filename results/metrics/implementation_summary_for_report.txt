@@ -1,0 +1,79 @@
+Implementation Summary for Report and Submission Use
+===================================================
+
+1. Overview of the Implemented System
+-------------------------------------
+The implemented system is an image steganography prototype developed for the project 'Adaptive Region-Aware Steganography (Content-Aware AI)'. The system includes both a baseline LSB method and a proposed adaptive region-aware method. The adaptive method uses image-content analysis to guide how secret data is embedded into the cover image.
+
+2. Baseline Implementation
+--------------------------
+The baseline implementation uses standard 1-bit LSB substitution. A text message is converted into binary form and embedded directly into the least significant bit of the image pixels. The baseline module also supports extraction, allowing the original hidden message to be recovered from the stego image.
+
+3. Proposed Adaptive Implementation
+-----------------------------------
+The proposed method improves on the baseline by introducing adaptive, region-aware embedding. Instead of treating the entire image uniformly, the system first analyzes the image using three content cues: edge information, texture complexity, and saliency. These cues are combined into a suitability score map, which is then used to control the embedding strength in different regions.
+
+In the current prototype:
+- High-suitability regions use stronger embedding.
+- Medium-suitability regions use lighter embedding.
+- Low-suitability regions are skipped.
+
+The adaptive method also includes a 32-bit payload-length header to support reliable extraction.
+
+4. Image Analysis Components
+----------------------------
+The following image-analysis modules were implemented:
+- Edge analysis using Canny edge detection.
+- Texture analysis using local standard deviation.
+- Saliency analysis using spectral residual saliency.
+- Region suitability mapping by combining all three cues into a single score map.
+
+5. Extraction and Recovery
+--------------------------
+Both the baseline and adaptive systems support message extraction. For the adaptive method, extraction uses the same region-suitability logic and reads the exact payload length using the embedded header. This enables the hidden message to be recovered correctly from the adaptive stego image.
+
+6. Evaluation Work Completed
+----------------------------
+The current prototype has been evaluated using:
+- PSNR (Peak Signal-to-Noise Ratio)
+- SSIM (Structural Similarity Index Measure)
+- Payload size
+- Adaptive extraction success
+
+The system also includes baseline-versus-adaptive comparison and multi-image testing.
+
+7. Current Experimental Status
+------------------------------
+At the current stage, the system is operational and capable of:
+- Baseline embedding and extraction
+- Adaptive embedding and extraction
+- Image-content analysis
+- Region suitability mapping
+- Single-image comparison
+- Multi-image testing
+- Summary and graph generation
+
+8. Key Findings
+---------------
+The baseline method generally produced slightly higher PSNR values in the current tests, which is expected because it uses a simpler and lighter embedding strategy. However, the adaptive method successfully embedded and extracted the hidden message while introducing region-aware and content-aware behavior. This makes the adaptive system more relevant to the project objective, even when baseline quality metrics are slightly higher in some cases.
+
+9. Current Limitations
+----------------------
+The current implementation still has some limitations:
+- Testing has been performed on a limited number of images.
+- The suitability logic uses manually selected weights.
+- The current approach is pixel-based rather than block-based.
+- Evaluation is currently focused mainly on PSNR, SSIM, and extraction success.
+
+10. Next Improvements
+---------------------
+Possible future improvements include:
+- Testing on more images and message sizes.
+- Refining the suitability weighting logic.
+- Exploring block-based region classification.
+- Adding additional security or detectability evaluation.
+- Improving experimental depth for final report discussion.
+
+11. Overall Conclusion
+----------------------
+The current implementation provides a strong prototype foundation for the project. It demonstrates that adaptive, region-aware, and content-aware image steganography can be implemented in a practical undergraduate setting. The system is already suitable for use in further documentation, proof-of-concept explanation, and final-stage refinement.

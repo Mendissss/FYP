@@ -1,0 +1,8 @@
+Region Suitability Analysis Results
+==================================
+Mean suitability score: 0.221165
+Max suitability score: 1.000000
+Min suitability score: 0.000000
+High suitability pixels: 4963
+Medium suitability pixels: 8199
+Low suitability pixels: 406838

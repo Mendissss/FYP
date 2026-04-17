@@ -1,0 +1,10 @@
+Week 08 Progress
+
+- Created adaptive embedding module
+- Loaded cover image successfully
+- Generated region suitability map inside the adaptive pipeline
+- Read secret message and converted it to binary
+- Embedded secret message adaptively based on suitability score
+- Generated adaptive stego image: adaptive_stego_img1.png
+- Saved adaptive embedding statistics to adaptive_embedding.txt
+- Week 08 completed successfully

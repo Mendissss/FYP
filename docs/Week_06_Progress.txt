@@ -1,0 +1,10 @@
+Week 06 Progress
+
+- Installed OpenCV contrib support for saliency analysis
+- Created saliency analysis module
+- Loaded cover image successfully
+- Generated saliency map using spectral residual method
+- Saved saliency map: img1_saliency_map.png
+- Calculated saliency statistics
+- Saved saliency statistics to saliency_analysis.txt
+- Week 06 completed successfully

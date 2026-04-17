@@ -1,0 +1,36 @@
+Week 12 Result Summary
+======================
+
+Per-image results
+-----------------
+Image: img1.png
+  Baseline PSNR: 85.5362 dB
+  Adaptive PSNR: 82.9540 dB
+  Adaptive extraction success: True
+
+Image: img2.png
+  Baseline PSNR: 84.3795 dB
+  Adaptive PSNR: 80.5461 dB
+  Adaptive extraction success: True
+
+Image: img3.png
+  Baseline PSNR: 92.0039 dB
+  Adaptive PSNR: 90.1143 dB
+  Adaptive extraction success: True
+
+Image: img4.png
+  Baseline PSNR: 91.9428 dB
+  Adaptive PSNR: 87.8388 dB
+  Adaptive extraction success: True
+
+Overall summary
+---------------
+Average baseline PSNR: 88.4656 dB
+Average adaptive PSNR: 85.3633 dB
+Average PSNR difference (baseline - adaptive): 3.1023 dB
+Adaptive extraction success count: 4/4
+
+Interpretation
+--------------
+Baseline method has higher average PSNR than the adaptive method.
+Adaptive extraction succeeded for all tested images.

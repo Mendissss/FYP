@@ -1,0 +1,52 @@
+Multi-Image Test Results
+========================
+Payload characters: 65
+Payload bits: 520
+
+Image: img1.png
+------------------------------
+Baseline PSNR: 85.0183 dB
+Baseline SSIM: 1.000000
+Adaptive PSNR: 81.8510 dB
+Adaptive SSIM: 1.000000
+Adaptive extraction success: True
+
+Image: img1_before_supervisor_demo.png
+------------------------------
+Baseline PSNR: 85.0183 dB
+Baseline SSIM: 1.000000
+Adaptive PSNR: 81.8510 dB
+Adaptive SSIM: 1.000000
+Adaptive extraction success: True
+
+Image: img1_demo_backup.png
+------------------------------
+Baseline PSNR: 85.0183 dB
+Baseline SSIM: 1.000000
+Adaptive PSNR: 81.8510 dB
+Adaptive SSIM: 1.000000
+Adaptive extraction success: True
+
+Image: img2.png
+------------------------------
+Baseline PSNR: 83.7443 dB
+Baseline SSIM: 1.000000
+Adaptive PSNR: 79.8185 dB
+Adaptive SSIM: 1.000000
+Adaptive extraction success: True
+
+Image: img3.png
+------------------------------
+Baseline PSNR: 91.7556 dB
+Baseline SSIM: 1.000000
+Adaptive PSNR: 89.6744 dB
+Adaptive SSIM: 1.000000
+Adaptive extraction success: True
+
+Image: img4.png
+------------------------------
+Baseline PSNR: 91.3016 dB
+Baseline SSIM: 1.000000
+Adaptive PSNR: 87.2312 dB
+Adaptive SSIM: 1.000000
+Adaptive extraction success: True

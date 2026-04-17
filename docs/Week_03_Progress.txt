@@ -1,0 +1,8 @@
+Week 03 Progress
+
+- Created baseline evaluation script
+- Calculated PSNR between original and stego image
+- Calculated SSIM between original and stego image
+- Calculated payload in characters and bits
+- Saved evaluation results to baseline_evaluation.txt
+- Week 03 completed successfully

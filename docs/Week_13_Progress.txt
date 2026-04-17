@@ -1,0 +1,9 @@
+Week 13 Progress
+
+- Created final experimental result pack module
+- Summarized payload, single-image comparison, and multi-image testing
+- Calculated average PSNR results
+- Added interpretation of findings
+- Listed key supporting result files
+- Generated final_experimental_result_pack.txt
+- Week 13 completed successfully

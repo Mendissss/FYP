@@ -1,0 +1,9 @@
+Week 10 Progress
+
+- Created baseline vs adaptive comparison module
+- Loaded original, baseline stego, and adaptive stego images
+- Calculated PSNR for both methods
+- Calculated SSIM for both methods
+- Calculated payload size in characters and bits
+- Saved comparison results to baseline_vs_adaptive_comparison.txt
+- Week 10 completed successfully

@@ -1,0 +1,7 @@
+Adaptive Embedding Results
+==========================
+Payload bits: 520
+Embedded bits: 520
+High-suitability embedding operations: 177
+Medium-suitability embedding operations: 166
+Low-suitability skipped pixels: 16198
